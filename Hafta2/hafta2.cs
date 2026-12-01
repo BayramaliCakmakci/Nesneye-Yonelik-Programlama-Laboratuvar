@@ -58,7 +58,6 @@
                 Console.WriteLine("Cihaz Açık");
             }
 
-            Console.WriteLine("--------------------");
         }
     }
 
@@ -84,6 +83,7 @@
     public override void BilgileriGoster()
     {
         base.BilgileriGoster();
+        Console.WriteLine("Cihaz Türü: Lamba");
         Console.WriteLine("Parlaklık: %" + Parlaklik);
     }
     }
